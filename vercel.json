@@ -3,5 +3,15 @@
   "framework": null,
   "buildCommand": "",
   "installCommand": "",
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/products", "destination": "/" },
+    { "source": "/services", "destination": "/" },
+    { "source": "/websites", "destination": "/" },
+    { "source": "/mentor", "destination": "/" },
+    { "source": "/resources", "destination": "/" },
+    { "source": "/about", "destination": "/" }
+  ]
 }

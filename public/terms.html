@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow">
+
+  <title>Terms of Service - Spironova AI | Usage Agreement</title>
+  <meta name="description"
+    content="Terms of service for the Spironova AI public website.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spironova AI">
+  <meta property="og:title" content="Terms of Service - Spironova AI">
+  <meta property="og:description" content="The terms for using the Spironova AI public website.">
+
+  <link rel="icon" type="image/png" href="/static/spironova_ai_images/spironova_tech_images.png">
+  <link rel="apple-touch-icon" href="/static/spironova_ai_images/spironova_tech_images.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #5d7184;
+      --primary: #2563eb;
+      --primary-dark: #1e40af;
+      --primary-soft: #e0e7ff;
+      --line: #e2e8f0;
+      --surface: #fff;
+      --page: #f4f7fb;
+      --gradient-brand: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+      --display: "Plus Jakarta Sans", "Inter", sans-serif;
+      --body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --shadow: 0 10px 35px rgba(23, 35, 66, .05);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 28px; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 400 15px/1.75 var(--body); -webkit-font-smoothing: antialiased; }
+    a { color: var(--primary-dark); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #a8b7ff; outline-offset: 3px; border-radius: 4px; }
+    .site-header { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .header-inner { width: min(1100px, calc(100% - 48px)); min-height: 76px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand-mark { width: 40px; height: 40px; border-radius: 11px; background: var(--gradient-brand); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 14px rgba(37, 99, 235, .28); overflow: hidden; flex-shrink: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: contain; padding: 6px; }
+    .brand-name { display: block; font: 800 16px/1.25 var(--display); letter-spacing: -.45px; }
+    .brand-subtitle { display: block; margin-top: 3px; color: #8791a5; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .header-link { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 9px 13px; color: #52617c; font-size: 12px; font-weight: 700; text-decoration: none; transition: .2s ease; }
+    .header-link:hover { border-color: #c8d2ff; color: var(--primary); background: #fafbff; }
+    .hero { background: linear-gradient(120deg, #e0e7ff 0%, #f7f9ff 58%, #dbe4ff 100%); border-bottom: 1px solid #e5eafa; padding: 48px 24px 70px; }
+    .hero-inner { width: min(760px, 100%); margin: auto; text-align: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 11px; border: 1px solid #dfe6ff; border-radius: 999px; background: #fff; color: var(--primary); font-size: 10px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+    h1 { margin: 18px 0 10px; font: 800 clamp(31px, 4vw, 43px)/1.2 var(--display); letter-spacing: -1.6px; }
+    .hero p { max-width: 590px; margin: 0 auto; color: var(--muted); font-size: 14px; }
+    .meta { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 9px 18px; margin-top: 21px; color: #78849a; font-size: 11px; }
+    .meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .meta i { color: var(--primary); }
+    .page-layout { width: min(1100px, calc(100% - 48px)); margin: -30px auto 64px; display: grid; grid-template-columns: 230px minmax(0, 1fr); align-items: start; gap: 22px; position: relative; }
+    .toc, .policy-card { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
+    .toc { padding: 18px 13px; position: sticky; top: 20px; }
+    .toc h2 { margin: 0 10px 12px; color: #8b95a8; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .toc nav { display: grid; gap: 3px; }
+    .toc a { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 9px; color: #5d6a82; font-size: 11px; font-weight: 600; line-height: 1.45; text-decoration: none; transition: .18s ease; }
+    .toc a span { display: grid; place-items: center; flex: 0 0 23px; height: 23px; border-radius: 7px; background: #f3f5fa; color: #7a869d; font-size: 10px; }
+    .toc a:hover, .toc a.active { background: var(--primary-soft); color: var(--primary-dark); }
+    .toc a:hover span, .toc a.active span { background: #dce5ff; color: var(--primary-dark); }
+    .toc-note { margin: 15px 5px 0; padding: 13px 12px; border-radius: 10px; background: #f7f8fc; color: #77839a; font-size: 10px; line-height: 1.65; }
+    .toc-note strong { display: block; margin-bottom: 3px; color: #42516e; font-size: 11px; }
+    .policy-card { padding: clamp(23px, 4vw, 42px); min-width: 0; }
+    .policy-intro { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .policy-intro h2 { margin: 0 0 8px; font: 800 20px/1.4 var(--display); letter-spacing: -.5px; }
+    .policy-intro p { margin: 0; color: var(--muted); font-size: 13px; }
+    .policy-section { padding: 23px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 24px; }
+    .policy-section:last-of-type { border-bottom: 0; padding-bottom: 5px; }
+    .section-heading { display: flex; align-items: flex-start; gap: 13px; margin-bottom: 9px; }
+    .section-number { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border-radius: 10px; background: var(--gradient-brand); color: #fff; font: 800 11px var(--display); }
+    .section-heading h2 { margin: 3px 0 0; font: 800 15px/1.45 var(--display); letter-spacing: -.2px; }
+    .policy-section p { margin: 0 0 10px 47px; color: #526079; font-size: 13px; line-height: 1.85; }
+    .policy-section ul { margin: 7px 0 0 47px; padding-left: 18px; color: #526079; font-size: 13px; line-height: 1.85; }
+    .policy-section li { padding-left: 3px; margin: 4px 0; }
+    .contact-callout { margin: 25px 0 0; padding: 19px; display: flex; align-items: center; gap: 13px; background: #f1f4ff; border: 1px solid #dfe6ff; border-radius: 12px; }
+    .contact-icon { display: grid; place-items: center; flex: 0 0 38px; height: 38px; border-radius: 10px; background: var(--gradient-brand); color: #fff; font-size: 14px; }
+    .contact-callout strong { display: block; color: var(--ink); font: 700 12px var(--display); }
+    .contact-callout p { margin: 4px 0 0; color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+    footer { border-top: 1px solid var(--line); background: #fff; }
+    .footer-inner { width: min(1100px, calc(100% - 48px)); min-height: 70px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 14px; color: #8a94a8; font-size: 11px; }
+    .footer-links { display: flex; gap: 16px; }
+    .footer-links a { color: #64718a; text-decoration: none; }
+    .footer-links a:hover { color: var(--primary); }
+    @media (max-width: 800px) { .page-layout { grid-template-columns: 1fr; } .toc { position: static; } .toc nav { grid-template-columns: repeat(2, minmax(0,1fr)); } .toc-note { display: none; } }
+    @media (max-width: 560px) {
+      .header-inner, .footer-inner { width: calc(100% - 28px); }
+      .header-inner { min-height: 67px; }
+      .brand-mark { width: 34px; height: 34px; }
+      .brand-name { font-size: 14px; }
+      .header-link { padding: 8px 10px; font-size: 10px; }
+      .hero { padding: 38px 17px 54px; }
+      h1 { letter-spacing: -1px; }
+      .hero p { font-size: 12px; }
+      .page-layout { width: calc(100% - 24px); margin-top: -24px; gap: 14px; margin-bottom: 40px; }
+      .toc { padding: 14px 10px; }
+      .toc nav { grid-template-columns: 1fr; }
+      .policy-card { padding: 20px 16px; }
+      .policy-intro h2 { font-size: 18px; }
+      .policy-section { padding: 19px 0; }
+      .section-heading { gap: 10px; }
+      .section-number { flex-basis: 30px; height: 30px; }
+      .section-heading h2 { font-size: 13px; }
+      .policy-section p, .policy-section ul { margin-left: 40px; font-size: 12px; }
+      .contact-callout { align-items: flex-start; padding: 14px; }
+      .footer-inner { padding: 17px 0; flex-direction: column; justify-content: center; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="Spironova AI home">
+        <span class="brand-mark"><img src="/static/spironova_ai_images/spironova_tech_images.png" alt=""></span>
+        <span><span class="brand-name">Spironova AI</span><span class="brand-subtitle">Terms &amp; Conditions</span></span>
+      </a>
+      <a class="header-link" href="/">Back to website</a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-inner">
+      <span class="eyebrow"><i class="fa-solid fa-file-contract" aria-hidden="true"></i> Your agreement with us</span>
+      <h1 id="page-title">Terms of Service</h1>
+      <p>These terms describe how you may use the Spironova AI website and its published materials.</p>
+      <div class="meta">
+        <span><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Usage agreement</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="page-layout">
+    <aside class="toc" aria-label="Terms of service contents">
+      <h2>On this page</h2>
+      <nav>
+        <a class="active" href="#introduction"> Introduction</a>
+        <a href="#about"> About Spironova AI</a>
+        <a href="#acceptance"> Product and service information</a>
+        <a href="#responsibilities"> Using the website</a>
+        <a href="#ip"> Intellectual property</a>
+        <a href="#contact"> Contact</a>
+      </nav>
+      <div class="toc-note"><strong><i class="fa-regular fa-circle-question" aria-hidden="true"></i> Have a question?</strong> Contact our support team using the email address listed in this policy.</div>
+    </aside>
+
+    <article class="policy-card">
+      <div class="policy-intro">
+        <h2>Terms of Service</h2>
+        <p>The website introduces Spironova AI’s products and services and provides ways to contact our team.</p>
+      </div>
+
+      <section class="policy-section" id="introduction">
+        <div class="section-heading"><h2>Introduction</h2></div>
+        <p>By using this website, you agree to these terms. You can contact us with any questions about the website or its content.</p>
+      </section>
+
+      <section class="policy-section" id="about">
+        <div class="section-heading"><h2>About Spironova AI</h2></div>
+        <p>We provide business software, applied AI solutions, website development and consulting for organizations and professionals.</p>
+      </section>
+
+      <section class="policy-section" id="acceptance">
+        <div class="section-heading"><h2>Product and service information</h2></div>
+        <p>Descriptions and brochures provide general information. Contact our team to discuss the features, scope and availability that apply to your project.</p>
+      </section>
+
+      <section class="policy-section" id="responsibilities">
+        <div class="section-heading"><h2>Using the website</h2></div>
+        <p>Use the website lawfully and respect the rights of others. Please avoid sending confidential records or sensitive personal information in an initial inquiry.</p>
+      </section>
+
+      <section class="policy-section" id="ip">
+        <div class="section-heading"><h2>Intellectual property</h2></div>
+        <p>The content, branding and materials on this website belong to Spironova AI or their respective owners. You may share links to the published brochures.</p>
+      </section>
+
+      <section class="policy-section" id="contact">
+        <div class="section-heading"><h2>Contact</h2></div>
+        <p>For questions, reach us at <a href="mailto:support@spironova.ai">support@spironova.ai</a>.</p>
+      </section>
+
+      <div class="contact-callout">
+        <span class="contact-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+        <div><strong>Questions about these terms?</strong><p>Contact our support team: <a href="mailto:support@spironova.ai">support@spironova.ai</a></p></div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; <span id="currentYear">2026</span> Spironova AI. All rights reserved.</span>
+      <div class="footer-links"><a href="/terms" aria-current="page">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="/">Home</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      const links = Array.from(document.querySelectorAll('.toc nav a'));
+      const sections = links.map(function (link) {
+        return document.querySelector(link.getAttribute('href'));
+      }).filter(Boolean);
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              links.forEach(function (link) {
+                const active = link.getAttribute('href') === '#' + entry.target.id;
+                link.classList.toggle('active', active);
+              });
+            }
+          });
+        }, { rootMargin: '-15% 0px -70% 0px' });
+        sections.forEach(function (section) { observer.observe(section); });
+      }
+
+      document.querySelectorAll('.toc nav a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          links.forEach(function (item) { item.classList.toggle('active', item === link); });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

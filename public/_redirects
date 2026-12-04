@@ -1,0 +1,15 @@
+# Send section URLs with a trailing slash to their canonical URLs.
+/products/ /products 308
+/services/ /services 308
+/websites/ /websites 308
+/mentor/ /mentor 308
+/resources/ /resources 308
+/about/ /about 308
+
+# Serve the homepage while keeping the section URL in the browser.
+/products / 200
+/services / 200
+/websites / 200
+/mentor / 200
+/resources / 200
+/about / 200

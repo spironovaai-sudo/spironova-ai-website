@@ -1,18 +1,623 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#03132f">
-    <meta name="description" content="Spironova AI — AI solutions for people, institutions and businesses. Our website is coming soon.">
-    <title>Spironova AI | Coming Soon</title>
-    <link rel="stylesheet" href="/styles.css">
-    <script src="/script.js" defer></script>
-  </head>
-  <body>
-    <main>
-      <img id="coming-soon" src="/assets/coming-soon.png" width="1672" height="941" alt="Spironova AI. Our website is coming soon. AI solutions for education, HR and recruitment, healthcare (SpiroCare), finance and banking, retail and e-commerce, and custom website development. www.spironova-ai.com." fetchpriority="high">
-      <p id="image-error" role="alert" hidden>The image could not load. Please refresh the page.</p>
+    <meta name="theme-color" content="#f8faff">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="Spironova AI delivers integrated software and applied AI for healthcare providers, schools and colleges, recruitment teams and growing businesses, along with professional website development.">
+    <title>Spironova AI | Business Software, Applied AI and Website Development</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Spironova AI">
+    <meta property="og:title" content="Spironova AI | Connected software. Applied intelligence.">
+    <meta property="og:description" content="Integrated software and applied AI for healthcare, education, recruitment and growing businesses.">
+    <link rel="icon" type="image/png" href="/static/spironova_ai_images/spironova_tech_images.png">
+    <link rel="apple-touch-icon" href="/static/spironova_ai_images/spironova_tech_images.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/home-light.css?v=public1">
+    <link rel="stylesheet" href="/static/css/home-prism.css?v=public1">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "description": "Integrated software, applied AI solutions, website development.", "logo": "/static/spironova_ai_images/spironova_tech_images.png", "name": "Spironova AI", "telephone": "+919363724678"}</script>
+    <script id="homeSectionPaths" type="application/json">{"about": "/about", "mentor": "/mentor", "products": "/products", "resources": "/resources", "services": "/services", "websites": "/websites"}</script>
+    <script src="/static/js/home.js?v=public1" defer></script>
+    <script src="/static/js/home-motion.js?v=20261129b" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- ============================== HEADER ============================== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="/" aria-label="Spironova AI home">
+                <img src="/static/spironova_ai_images/spironova_tech_images.png" alt="" width="42" height="42">
+                <span>Spironova <b>AI</b></span>
+            </a>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <details class="nav-dropdown" id="productMenu">
+                    <summary>Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="product-menu">
+                        <div class="menu-product-grid">
+                            <a href="/products" data-open-product="health" aria-haspopup="dialog">
+                                <span class="icon-tile teal"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span>
+                                <span><strong>Spironova Health</strong><small>Healthcare</small></span>
+                            </a>
+                            <a href="/products" data-open-product="connect" aria-haspopup="dialog">
+                                <span class="icon-tile teal"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></span>
+                                <span><strong>SpiroConnect AI</strong><small>Healthcare</small></span>
+                            </a>
+                            <a href="/products" data-open-product="followup" aria-haspopup="dialog">
+                                <span class="icon-tile teal"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></span>
+                                <span><strong>AI Patient Follow-up</strong><small>Healthcare</small></span>
+                            </a>
+                            <a href="/products" data-open-product="school" aria-haspopup="dialog">
+                                <span class="icon-tile blue"><i class="fa-solid fa-school" aria-hidden="true"></i></span>
+                                <span><strong>SpiroSchool</strong><small>Education</small></span>
+                            </a>
+                            <a href="/products" data-open-product="campus" aria-haspopup="dialog">
+                                <span class="icon-tile blue"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                                <span><strong>SpiroCampus</strong><small>Education</small></span>
+                            </a>
+                            <a href="/products" data-open-product="hire" aria-haspopup="dialog">
+                                <span class="icon-tile violet"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></span>
+                                <span><strong>SpiroHire AI</strong><small>Hiring</small></span>
+                            </a>
+                        </div>
+                        <a class="menu-footer" href="/products">View all products</a>
+                    </div>
+                </details>
+                <a href="/services" data-nav-section="services">Solutions</a>
+                <a href="/resources" data-nav-section="resources">Resources</a>
+                <a href="/about" data-nav-section="about">About</a>
+                <a href="/contact" class="mobile-contact">Contact us</a>
+            </nav>
+            <div class="header-actions">
+                <a class="button button-primary header-demo" href="/contact">Request a demo</a>
+                <button type="button" class="menu-toggle" id="menuBtn" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+    </header>
+    <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+
+    <main id="main-content">
+
+        <!-- ============================== HERO ============================== -->
+        <section class="hero" aria-labelledby="heroTitle">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="hero-glow glow-a"></span>
+                <span class="hero-glow glow-b"></span>
+                <span class="hero-glow glow-c"></span>
+                <span class="hero-lines"></span>
+            </div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="hero-pill"><span class="pill-dot" aria-hidden="true"></span> Software and applied AI for growing organizations</span>
+                    <h1 id="heroTitle">Connected software. <br><span class="heading-muted">Applied intelligence.</span></h1>
+                    <p class="hero-description">Spironova AI designs and delivers integrated software and practical AI solutions for healthcare providers, schools and colleges, recruitment teams, and growing businesses.</p>
+                    <div class="hero-actions">
+                        <a href="/products" class="button button-primary button-lg">Explore our products</a>
+                        <a href="/contact" class="button button-glass button-lg">Contact our team</a>
+                    </div>
+                    <ul class="hero-points">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><strong>Software that fits your needs</strong><span class="hero-point-description">Built around how your team works.</span></span></li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><strong>AI with human review</strong><span class="hero-point-description">Keep people involved in important decisions.</span></span></li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><strong>Connected tools in one place</strong><span class="hero-point-description">Bring your team’s daily tasks together.</span></span></li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><strong>Clear reports and insights</strong><span class="hero-point-description">Understand your data and make informed decisions.</span></span></li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><strong>Setup and ongoing support</strong><span class="hero-point-description">Help getting started and continued assistance.</span></span></li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual">
+                    <svg class="hero-flow-lines" id="heroFlowLines" viewBox="0 0 1200 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                        <defs>
+                            <linearGradient id="heroFlowColour" x1="1150" y1="0" x2="100" y2="1000" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#9B92DA"/>
+                                <stop offset=".5" stop-color="#8D9DDD"/>
+                                <stop offset="1" stop-color="#89B7E0"/>
+                            </linearGradient>
+                            <linearGradient id="heroFlowFadeGradient" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="white" stop-opacity="0"/>
+                                <stop offset=".08" stop-color="white"/>
+                                <stop offset=".92" stop-color="white"/>
+                                <stop offset="1" stop-color="white" stop-opacity="0"/>
+                            </linearGradient>
+                            <mask id="heroFlowFade" x="0" y="0" width="1200" height="1000" maskUnits="userSpaceOnUse">
+                                <rect width="1200" height="1000" fill="url(#heroFlowFadeGradient)"/>
+                            </mask>
+                        </defs>
+                        <g mask="url(#heroFlowFade)">
+                            <g transform="translate(0 0)">
+                                <path class="flow-track" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100"/>
+                                <path class="flow-highlight flow-highlight-1" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100" pathLength="100"/>
+                            </g>
+                            <g transform="translate(28 -6)">
+                                <path class="flow-track" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100"/>
+                                <path class="flow-highlight flow-highlight-2" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100" pathLength="100"/>
+                            </g>
+                            <g transform="translate(56 -12)">
+                                <path class="flow-track" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100"/>
+                                <path class="flow-highlight flow-highlight-3" d="M1210-60C1035 75 1160 300 1062 455C965 610 590 595 395 780C245 920 175 1035-50 1100" pathLength="100"/>
+                            </g>
+                        </g>
+                    </svg>
+                    <div class="hero-showcase" id="heroShowcase">
+                        <div class="showcase-topline">
+                            <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                            <span class="mini-wordmark"><i class="fa-solid fa-shapes" aria-hidden="true"></i> Spironova Product Explorer</span>
+                            <span class="preview-badge">Product preview</span>
+                        </div>
+                        <div class="hero-tabs" role="tablist" aria-label="Preview our products by industry">
+                            <button type="button" role="tab" id="preview-tab-healthcare" aria-controls="preview-healthcare" aria-selected="true" tabindex="0" data-preview="healthcare"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Healthcare</button>
+                            <button type="button" role="tab" id="preview-tab-education" aria-controls="preview-education" aria-selected="false" tabindex="-1" data-preview="education"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</button>
+                            <button type="button" role="tab" id="preview-tab-hiring" aria-controls="preview-hiring" aria-selected="false" tabindex="-1" data-preview="hiring"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Hiring</button>
+                        </div>
+                        <div class="preview-stage">
+                            <div class="hero-scene teal is-active" id="preview-healthcare" role="tabpanel" aria-labelledby="preview-tab-healthcare" >
+                                <div class="preview-scene-heading"><p class="preview-scene-name">Healthcare · 3 products</p><p class="preview-scene-title">One connected patient journey</p></div>
+                                <div class="workflow-track">
+                                    <button type="button" class="workflow-step preview-product teal step-0" data-open-product="connect" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></span><span class="preview-product-text"><strong>SpiroConnect AI</strong><small>A simpler way to book care.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                    <button type="button" class="workflow-step preview-product teal step-1" data-open-product="health" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span><span class="preview-product-text"><strong>Spironova Health</strong><small>Connected care. Simpler operations.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                    <button type="button" class="workflow-step preview-product teal step-2" data-open-product="followup" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></span><span class="preview-product-text"><strong>AI Patient Follow-up</strong><small>Keep the next step in care connected.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                </div>
+                                <div class="workflow-result"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i><div><strong>Before, during and after care</strong><small>Booking · Treatment · Follow-up</small></div><span class="connection-mark" aria-hidden="true"><span></span><span></span><span></span></span></div>
+                            </div>
+                            <div class="hero-scene blue " id="preview-education" role="tabpanel" aria-labelledby="preview-tab-education" hidden>
+                                <div class="preview-scene-heading"><p class="preview-scene-name">Education · 2 products</p><p class="preview-scene-title">Complete academic visibility</p></div>
+                                <div class="workflow-track">
+                                    <button type="button" class="workflow-step preview-product blue step-0" data-open-product="school" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-school" aria-hidden="true"></i></span><span class="preview-product-text"><strong>SpiroSchool</strong><small>One school. A clearer picture.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                    <button type="button" class="workflow-step preview-product blue step-1" data-open-product="campus" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><span class="preview-product-text"><strong>SpiroCampus</strong><small>Your campus, working together.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                </div>
+                                <div class="workflow-result"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><div><strong>Schools and colleges, connected</strong><small>Teachers · Students · Management</small></div><span class="connection-mark" aria-hidden="true"><span></span><span></span><span></span></span></div>
+                            </div>
+                            <div class="hero-scene violet " id="preview-hiring" role="tabpanel" aria-labelledby="preview-tab-hiring" hidden>
+                                <div class="preview-scene-heading"><p class="preview-scene-name">Hiring · 1 product</p><p class="preview-scene-title">Structured, consistent hiring</p></div>
+                                <div class="workflow-track single">
+                                    <button type="button" class="workflow-step preview-product violet step-0" data-open-product="hire" aria-haspopup="dialog" aria-controls="productDialog"><span class="workflow-icon"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></span><span class="preview-product-text"><strong>SpiroHire AI</strong><small>Better conversations. Clearer hiring.</small></span><span class="workflow-check"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></button>
+                                </div>
+                                <ol class="preview-steps" aria-label="How SpiroHire AI works">
+<li class="step-0"><span aria-hidden="true">1</span> Match candidates</li><li class="step-1"><span aria-hidden="true">2</span> Interview &amp; evaluate</li><li class="step-2"><span aria-hidden="true">3</span> Human review</li>                                </ol>
+                                <div class="workflow-result"><i class="fa-solid fa-user-tie" aria-hidden="true"></i><div><strong>From resume to offer</strong><small>Candidates · Recruiters · Hiring managers</small></div><span class="connection-mark" aria-hidden="true"><span></span><span></span><span></span></span></div>
+                            </div>
+                        </div>
+                        <div class="showcase-footer"><span>Select a product for details</span><button type="button" id="previewPause" aria-label="Pause looping animations and automatic product previews" aria-pressed="false"><i class="fa-solid fa-pause" aria-hidden="true"></i> <span>Pause</span></button></div>
+                        <div class="showcase-float" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Human-centered design</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container industry-strip">
+                <div class="section-label "><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>Industries and services</span></div>
+                <ul>
+<li><a class="industry-chip" href="/services" data-solution-link="healthcare"><span class="industry-chip-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span>Healthcare</a></li><li><a class="industry-chip" href="/services" data-solution-link="education"><span class="industry-chip-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>Education</a></li><li><a class="industry-chip" href="/services" data-solution-link="hr"><span class="industry-chip-icon"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></span>HR &amp; Recruitment</a></li><li><a class="industry-chip" href="/services" data-solution-link="finance"><span class="industry-chip-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>Finance &amp; Banking</a></li><li><a class="industry-chip" href="/services" data-solution-link="retail"><span class="industry-chip-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>Retail &amp; E-commerce</a></li><li><a class="industry-chip" href="/services" data-solution-link="web-development"><span class="industry-chip-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>Web Development</a></li>                </ul>
+            </div>
+        </section>
+
+        <!-- ============================== PRODUCTS ============================== -->
+        <section class="section products-section" id="products" aria-labelledby="productsTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div class="section-label "><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>Our products</span></div>
+                    <h2 id="productsTitle">Purpose-built platforms, <br><span class="heading-muted">designed around real workflows.</span></h2>
+                    <p>Each platform addresses a specific operational need, bringing people, information and processes together in one system.</p>
+                </div>
+                <div class="filter-bar reveal" role="group" aria-label="Filter products">
+                    <button type="button" class="filter-button is-active" data-product-filter="all" aria-pressed="true">All products</button>
+                    <button type="button" class="filter-button" data-product-filter="healthcare" aria-pressed="false">Healthcare</button>
+                    <button type="button" class="filter-button" data-product-filter="education" aria-pressed="false">Education</button>
+                    <button type="button" class="filter-button" data-product-filter="hiring" aria-pressed="false">Hiring</button>
+                    <span class="result-count" id="productCount" role="status">Showing 6 products</span>
+                </div>
+                <div class="product-grid">
+                    <article class="product-card reveal teal stagger-0" data-product-category="healthcare">
+                        <div class="product-art"><img src="/static/images/home/health-visual.webp" alt="Spironova Health brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Healthcare</span></div>
+                        <div class="product-card-body">
+                            <h3>Spironova Health</h3>
+                            <p class="product-headline">Connected care. Simpler operations.</p>
+                            <p class="product-description">Bring patients, appointments, inpatient care, pharmacy, and billing into one connected workspace.</p>
+                            <button type="button" class="text-button" data-open-product="health" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about Spironova Health</span> </button>
+                        </div>
+                    </article>
+                    <article class="product-card reveal teal stagger-1" data-product-category="healthcare">
+                        <div class="product-art"><img src="/static/images/home/connect-visual.webp" alt="SpiroConnect AI brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i> Healthcare</span></div>
+                        <div class="product-card-body">
+                            <h3>SpiroConnect AI</h3>
+                            <p class="product-headline">A simpler way to book care.</p>
+                            <p class="product-description">An AI phone assistant for incoming appointment calls, with natural conversations instead of phone menus.</p>
+                            <button type="button" class="text-button" data-open-product="connect" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about SpiroConnect AI</span> </button>
+                        </div>
+                    </article>
+                    <article class="product-card reveal teal stagger-2" data-product-category="healthcare">
+                        <div class="product-art"><img src="/static/images/home/followup-visual.webp" alt="AI Patient Follow-up brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Healthcare</span></div>
+                        <div class="product-card-body">
+                            <h3>AI Patient Follow-up</h3>
+                            <p class="product-headline">Keep the next step in care connected.</p>
+                            <p class="product-description">Find patients due for follow-up, make outgoing reminder calls, and keep follow-up activity organized.</p>
+                            <button type="button" class="text-button" data-open-product="followup" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about AI Patient Follow-up</span> </button>
+                        </div>
+                    </article>
+                    <article class="product-card reveal blue stagger-0" data-product-category="education">
+                        <div class="product-art"><img src="/static/images/home/school-visual.webp" alt="SpiroSchool brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-school" aria-hidden="true"></i> Education</span></div>
+                        <div class="product-card-body">
+                            <h3>SpiroSchool</h3>
+                            <p class="product-headline">One school. A clearer picture.</p>
+                            <p class="product-description">Connect student records, attendance, exams, fees, behaviour, and leave with useful school insights.</p>
+                            <button type="button" class="text-button" data-open-product="school" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about SpiroSchool</span> </button>
+                        </div>
+                    </article>
+                    <article class="product-card reveal blue stagger-1" data-product-category="education">
+                        <div class="product-art"><img src="/static/images/home/campus-visual.webp" alt="SpiroCampus brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</span></div>
+                        <div class="product-card-body">
+                            <h3>SpiroCampus</h3>
+                            <p class="product-headline">Your campus, working together.</p>
+                            <p class="product-description">Bring departments, courses, faculty, attendance, exams, and fees into one college management platform.</p>
+                            <button type="button" class="text-button" data-open-product="campus" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about SpiroCampus</span> </button>
+                        </div>
+                    </article>
+                    <article class="product-card reveal violet stagger-2" data-product-category="hiring">
+                        <div class="product-art"><img src="/static/images/home/hire-visual.webp" alt="SpiroHire AI brochure illustration" width="720" height="440" loading="lazy"><span class="product-category"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Hiring</span></div>
+                        <div class="product-card-body">
+                            <h3>SpiroHire AI</h3>
+                            <p class="product-headline">Better conversations. Clearer hiring.</p>
+                            <p class="product-description">Connect resume screening, AI voice interviews, structured evaluations, and your recruitment pipeline.</p>
+                            <button type="button" class="text-button" data-open-product="hire" aria-haspopup="dialog" aria-controls="productDialog">Learn more<span class="sr-only"> about SpiroHire AI</span> </button>
+                        </div>
+                    </article>
+                </div>
+                <p class="section-note reveal">Not sure which platform fits your organization? <a href="/contact">Speak with our team</a></p>
+            </div>
+        </section>
+
+        <!-- ============================== SOLUTIONS ============================== -->
+        <section class="section services-section" id="services" aria-labelledby="servicesTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div class="section-label "><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>Industry solutions</span></div>
+                    <h2 id="servicesTitle">Solutions tailored <br><span class="heading-muted">to your industry.</span></h2>
+                    <p>From day-to-day operations to dedicated AI initiatives, we deliver solutions designed around the requirements of each sector.</p>
+                </div>
+                <div class="services-layout reveal">
+                    <div class="solution-tabs" role="tablist" aria-label="Industries and services" aria-orientation="vertical">
+<button type="button" class="solution-tab is-active" role="tab" id="tab-healthcare" aria-controls="panel-healthcare" aria-selected="true" tabindex="0" data-solution="healthcare"><span><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Healthcare</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><button type="button" class="solution-tab " role="tab" id="tab-education" aria-controls="panel-education" aria-selected="false" tabindex="-1" data-solution="education"><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><button type="button" class="solution-tab " role="tab" id="tab-hr" aria-controls="panel-hr" aria-selected="false" tabindex="-1" data-solution="hr"><span><i class="fa-solid fa-user-tie" aria-hidden="true"></i> HR &amp; Recruitment</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><button type="button" class="solution-tab " role="tab" id="tab-finance" aria-controls="panel-finance" aria-selected="false" tabindex="-1" data-solution="finance"><span><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Finance &amp; Banking</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><button type="button" class="solution-tab " role="tab" id="tab-retail" aria-controls="panel-retail" aria-selected="false" tabindex="-1" data-solution="retail"><span><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Retail &amp; E-commerce</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><button type="button" class="solution-tab " role="tab" id="tab-web-development" aria-controls="panel-web-development" aria-selected="false" tabindex="-1" data-solution="web-development"><span><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Web Development</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>                    </div>
+                    <div class="solution-stage">
+                        <div class="solution-panel is-active" id="panel-healthcare" role="tabpanel" aria-labelledby="tab-healthcare" tabindex="0" >
+                            <span class="panel-eyebrow">Healthcare operations</span>
+                            <h3>Coordinated hospital operations and patient communication.</h3>
+                            <p>Support daily hospital work and patient communication with connected software and AI assistance.</p>
+                            <div class="service-groups"><div><h4>Hospital &amp; clinic operations</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Patient records &amp; consultations</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Appointment, queue &amp; staff scheduling</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Pharmacy, billing &amp; medical inventory</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Admissions, beds &amp; discharge</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Hospital analytics &amp; reporting</span></li></ul></div><div><h4>Healthcare AI solutions</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Incoming appointment calls with SpiroConnect AI</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Outgoing patient follow-up reminders</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Medical document extraction</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Clinical report summarization</span></li></ul></div></div>
+                            <a href="/contact?interest=healthcare" class="button button-primary">Discuss your requirements</a>
+                        </div>
+                        <div class="solution-panel " id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabindex="0" hidden>
+                            <span class="panel-eyebrow">Education management</span>
+                            <h3>Unified administration and academic insight for schools and colleges.</h3>
+                            <p>Connected administration and practical insights for schools, colleges, teachers, and students.</p>
+                            <div class="service-groups"><div><h4>Management platforms</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>SpiroSchool for school operations</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>SpiroCampus for college administration</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Attendance, exams &amp; fee management</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Student, staff &amp; faculty records</span></li></ul></div><div><h4>Education AI solutions</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Student performance insights</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Curriculum gap analysis</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Dropout risk prediction</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Automated grading &amp; feedback assistance</span></li></ul></div></div>
+                            <a href="/contact?interest=education" class="button button-primary">Discuss your requirements</a>
+                        </div>
+                        <div class="solution-panel " id="panel-hr" role="tabpanel" aria-labelledby="tab-hr" tabindex="0" hidden>
+                            <span class="panel-eyebrow">Recruitment and workforce</span>
+                            <h3>Structured recruitment, supported by AI and led by your team.</h3>
+                            <p>Help your team identify, interview, and evaluate candidates through a well-organized recruitment process.</p>
+                            <div class="service-groups"><div><h4>Recruitment with SpiroHire AI</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Resume screening &amp; shortlisting</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Candidate skill matching</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>AI voice interviews &amp; assessments</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Interview summaries &amp; transcripts</span></li></ul></div><div><h4>Workforce solutions</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Employee onboarding assistance</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Employee attrition prediction</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Performance review summarization</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Hiring pipeline &amp; human approval</span></li></ul></div></div>
+                            <a href="/contact?interest=hr" class="button button-primary">Discuss your requirements</a>
+                        </div>
+                        <div class="solution-panel " id="panel-finance" role="tabpanel" aria-labelledby="tab-finance" tabindex="0" hidden>
+                            <span class="panel-eyebrow">Financial services</span>
+                            <h3>Faster document processing and clearer risk visibility.</h3>
+                            <p>Reduce repetitive document work and help your team understand the information behind their decisions.</p>
+                            <div class="service-groups"><div><h4>Documents &amp; operations</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Loan document processing</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>KYC &amp; onboarding document verification</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Regulatory compliance report automation</span></li></ul></div><div><h4>Intelligence &amp; support</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Fraud detection analytics</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Risk assessment dashboards</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>AI-powered customer support</span></li></ul></div></div>
+                            <a href="/contact?interest=finance" class="button button-primary">Discuss your requirements</a>
+                        </div>
+                        <div class="solution-panel " id="panel-retail" role="tabpanel" aria-labelledby="tab-retail" tabindex="0" hidden>
+                            <span class="panel-eyebrow">Retail and e-commerce</span>
+                            <h3>Customer intelligence and demand planning for modern retail.</h3>
+                            <p>Connect customer support, demand insights, and business intelligence for retail stores and online businesses.</p>
+                            <div class="service-groups"><div><h4>Customer experience</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>AI customer support chatbots</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Personalized recommendation engines</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Customer churn prediction</span></li></ul></div><div><h4>Planning &amp; decisions</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Sales forecasting dashboards</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Inventory &amp; demand analytics</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Dynamic pricing optimization</span></li></ul></div></div>
+                            <a href="/contact?interest=retail" class="button button-primary">Discuss your requirements</a>
+                        </div>
+                        <div class="solution-panel " id="panel-web-development" role="tabpanel" aria-labelledby="tab-web-development" tabindex="0" hidden>
+                            <span class="panel-eyebrow">Website development</span>
+                            <h3>Professional websites, designed, built and maintained for you.</h3>
+                            <p>Professional websites for companies, independent professionals, creators, and personal brands.</p>
+                            <div class="service-groups"><div><h4>For businesses</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Company &amp; Corporate Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Small Business Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>E-commerce &amp; Online Stores</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Product &amp; Service Landing Pages</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Booking &amp; Appointment Websites</span></li></ul></div><div><h4>For individuals</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Personal Portfolio Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Freelancer &amp; Consultant Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Resume &amp; Personal Branding Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Creator &amp; Artist Websites</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Blogs &amp; Personal Publications</span></li></ul></div><div><h4>Design &amp; ongoing support</h4><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Mobile-Friendly Design</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Website Redesign &amp; Modernization</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Content Management Systems</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Website Maintenance &amp; Support</span></li></ul></div></div>
+                            <a href="/contact?interest=web-development" class="button button-primary">Discuss your website project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== WEBSITES ============================== -->
+        <section class="section website-section" id="websites" aria-labelledby="websitesTitle">
+            <div class="container">
+                <div class="section-label reveal"><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>Website development</span></div>
+                <div class="website-layout">
+                    <div class="website-copy reveal from-left">
+                        <h2 id="websitesTitle">Professional websites, <br><span class="heading-muted">built for your business.</span></h2>
+                        <p>We design and develop websites for companies, independent professionals and creators, from corporate sites and online stores to portfolios and booking platforms.</p>
+                        <div class="website-tags"><span>Corporate websites</span><span>Online stores</span><span>Portfolios</span><span>Booking platforms</span></div>
+                        <div class="website-actions"><a class="button button-white" href="/contact?interest=web-development">Start your website project</a><a class="light-link" href="/brochures/website-packages.pdf" target="_blank" rel="noopener">View packages and pricing</a></div>
+                        <p class="website-footnote">Design, development, launch and ongoing maintenance.</p>
+                    </div>
+                    <div class="website-visual reveal from-right">
+                        <img src="/static/images/home/websites-visual.webp" alt="Brochure illustration of a responsive website on laptop, tablet, and phone" width="980" height="620" loading="lazy">
+                        <div class="website-caption"><span><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Responsive on every device</span><span><i class="fa-solid fa-palette" aria-hidden="true"></i> Tailored to your brand identity</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== MENTOR ============================== -->
+        <section class="mentor-section" id="mentor" aria-labelledby="mentorTitle">
+            <div class="container">
+                <div class="section-label reveal"><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>Spironova Mentor</span></div>
+                <div class="mentor-layout reveal zoom">
+                    <div class="mentor-symbol" aria-hidden="true"><i class="fa-solid fa-brain" aria-hidden="true"></i><span><i class="fa-solid fa-code" aria-hidden="true"></i></span></div>
+                    <div><h2 id="mentorTitle">Guided AI adoption for your team.</h2><p>Our engineers guide your team through fine-tuning a model in your own environment, covering readiness, training and review.</p></div>
+                    <a class="button button-glass" href="/contact?interest=mentor">Learn about mentorship</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== RESOURCES ============================== -->
+        <section class="section resources-section" id="resources" aria-labelledby="resourcesTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div class="section-label "><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></span>Resources</span></div>
+                    <h2 id="resourcesTitle">Product brochures, <br><span class="heading-muted">ready to share.</span></h2>
+                    <p>Review detailed information on each product and service, and share it with your team.</p>
+                </div>
+                <div class="brochure-grid" id="brochureGrid">
+                    <article class="brochure-card reveal stagger-0" data-brochure-category="company" data-brochure-search="meet spironova ai our company, industries, and services. company">
+                        <a class="brochure-cover" href="/brochures/company.pdf" target="_blank" rel="noopener" aria-label="View Meet Spironova AI PDF in a new tab"><img src="/static/images/home/company-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Company</span>
+                            <h3>Meet Spironova AI</h3>
+                            <p>Our company, industries, and services.</p>
+                            <small>PDF · 7 pages · 24.2 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/company.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: Meet Spironova AI (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-1" data-brochure-category="healthcare" data-brochure-search="spironova health connected hospital and clinic management. healthcare">
+                        <a class="brochure-cover" href="/brochures/health.pdf" target="_blank" rel="noopener" aria-label="View Spironova Health PDF in a new tab"><img src="/static/images/home/health-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Healthcare</span>
+                            <h3>Spironova Health</h3>
+                            <p>Connected hospital and clinic management.</p>
+                            <small>PDF · 10 pages · 1.5 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/health.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: Spironova Health (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-2" data-brochure-category="healthcare" data-brochure-search="spiroconnect ai appointment support through natural phone conversations. healthcare">
+                        <a class="brochure-cover" href="/brochures/connect.pdf" target="_blank" rel="noopener" aria-label="View SpiroConnect AI PDF in a new tab"><img src="/static/images/home/connect-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Healthcare</span>
+                            <h3>SpiroConnect AI</h3>
+                            <p>Appointment support through natural phone conversations.</p>
+                            <small>PDF · 6 pages · 0.9 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/connect.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: SpiroConnect AI (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-0" data-brochure-category="healthcare" data-brochure-search="ai patient follow-up patient reminders and organized follow-up activity. healthcare">
+                        <a class="brochure-cover" href="/brochures/followup.pdf" target="_blank" rel="noopener" aria-label="View AI Patient Follow-up PDF in a new tab"><img src="/static/images/home/followup-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Healthcare</span>
+                            <h3>AI Patient Follow-up</h3>
+                            <p>Patient reminders and organized follow-up activity.</p>
+                            <small>PDF · 6 pages · 0.9 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/followup.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: AI Patient Follow-up (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-1" data-brochure-category="education" data-brochure-search="spiroschool school management and student analytics. education">
+                        <a class="brochure-cover" href="/brochures/school.pdf" target="_blank" rel="noopener" aria-label="View SpiroSchool PDF in a new tab"><img src="/static/images/home/school-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Education</span>
+                            <h3>SpiroSchool</h3>
+                            <p>School management and student analytics.</p>
+                            <small>PDF · 12 pages · 2.2 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/school.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: SpiroSchool (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-2" data-brochure-category="education" data-brochure-search="spirocampus college operations and academic insights. education">
+                        <a class="brochure-cover" href="/brochures/campus.pdf" target="_blank" rel="noopener" aria-label="View SpiroCampus PDF in a new tab"><img src="/static/images/home/campus-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Education</span>
+                            <h3>SpiroCampus</h3>
+                            <p>College operations and academic insights.</p>
+                            <small>PDF · 9 pages · 1.9 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/campus.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: SpiroCampus (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-0" data-brochure-category="hiring" data-brochure-search="spirohire ai a connected recruitment journey, from resume to offer. hiring">
+                        <a class="brochure-cover" href="/brochures/hire.pdf" target="_blank" rel="noopener" aria-label="View SpiroHire AI PDF in a new tab"><img src="/static/images/home/hire-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Hiring</span>
+                            <h3>SpiroHire AI</h3>
+                            <p>A connected recruitment journey, from resume to offer.</p>
+                            <small>PDF · 6 pages · 1.0 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/hire.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: SpiroHire AI (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-1" data-brochure-category="websites" data-brochure-search="custom website development websites for businesses, professionals, and creators. websites">
+                        <a class="brochure-cover" href="/brochures/websites.pdf" target="_blank" rel="noopener" aria-label="View Custom Website Development PDF in a new tab"><img src="/static/images/home/websites-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Websites</span>
+                            <h3>Custom Website Development</h3>
+                            <p>Websites for businesses, professionals, and creators.</p>
+                            <small>PDF · 6 pages · 1.2 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/websites.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: Custom Website Development (new tab)</span></a></div>
+                        </div>
+                    </article>
+                    <article class="brochure-card reveal stagger-2" data-brochure-category="websites" data-brochure-search="website packages &amp; pricing package inclusions, pricing, and ongoing website care. websites">
+                        <a class="brochure-cover" href="/brochures/website-packages.pdf" target="_blank" rel="noopener" aria-label="View Website Packages &amp; Pricing PDF in a new tab"><img src="/static/images/home/website-packages-cover.webp" alt="" width="320" height="452" loading="lazy"></a>
+                        <div class="brochure-info">
+                            <span class="brochure-category">Websites</span>
+                            <h3>Website Packages &amp; Pricing</h3>
+                            <p>Package inclusions, pricing, and ongoing website care.</p>
+                            <small>PDF · 6 pages · 1.2 MB</small>
+                            <div class="brochure-actions"><a href="/brochures/website-packages.pdf" target="_blank" rel="noopener">View brochure<span class="sr-only">: Website Packages &amp; Pricing (new tab)</span></a></div>
+                        </div>
+                    </article>
+                </div>
+                <p id="brochureEmpty" class="empty-state" hidden>No brochures match your search. Try a different product or topic.</p>
+                <div class="resource-more"><button type="button" class="button button-glass" id="brochureMore" aria-expanded="false" aria-controls="brochureGrid" hidden>View all brochures <i class="fa-solid fa-plus" aria-hidden="true"></i></button></div>
+            </div>
+        </section>
+
+        <!-- ============================== ABOUT ============================== -->
+        <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+            <div class="container">
+                <div class="section-label reveal"><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-building" aria-hidden="true"></i></span>About Spironova AI</span></div>
+                <div class="about-layout">
+                    <div class="about-intro reveal from-left">
+                        <h2 id="aboutTitle">Technology shaped <br><span class="heading-muted">around your needs.</span></h2>
+                        <p>Spironova AI brings together software engineering, applied AI and user-centered design to simplify complex work. Every engagement begins with your people, your processes and your objectives.</p>
+                        <div class="brand-promise"><img src="/static/spironova_ai_images/spironova_tech_images.png" alt="" width="48" height="48"><span>Innovate. Automate. Accelerate.</span></div>
+                    </div>
+                    <ol class="approach-list">
+                        <li class="reveal from-right stagger-0"><span class="approach-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span><div><span class="approach-step">Step 01</span><h3>Discovery</h3><p>We study your workflows and identify the problems most worth solving.</p></div></li>
+                        <li class="reveal from-right stagger-1"><span class="approach-icon"><i class="fa-solid fa-shapes" aria-hidden="true"></i></span><div><span class="approach-step">Step 02</span><h3>Solution design and delivery</h3><p>We combine the right tools, clear interfaces and practical AI into one coherent solution.</p></div></li>
+                        <li class="reveal from-right stagger-2"><span class="approach-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><div><span class="approach-step">Step 03</span><h3>Adoption and support</h3><p>We support your team as they adopt the technology, build confidence and grow with it.</p></div></li>
+                    </ol>
+                </div>
+                <div class="company-story" aria-labelledby="companyStoryTitle">
+                    <div class="reveal from-left">
+                        <h3 id="companyStoryTitle">The Spironova AI Difference</h3>
+                        <p>Our name embodies our mission: <strong>"Spiro"</strong> from the Latin spīrāre, meaning "to breathe life," and <strong>"Nova"</strong> meaning "a new star" or "a burst of light."</p>
+                        <p>Together, Spironova AI represents <strong>"Breathing life into new stars of innovation."</strong> We believe every individual has the potential to shine brightly in the tech industry when given the right tools and guidance.</p>
+                    </div>
+                    <ul class="company-symbols reveal from-right" aria-label="The meaning behind our identity">
+                            <li><img src="/static/spironova_ai_images/spironova_ai_book_knowledge.png" alt="" width="48" height="48" loading="lazy"><span>Knowledge &amp; Learning</span></li>
+                            <li><img src="/static/spironova_ai_images/spironova_ai_brain.png" alt="" width="48" height="48" loading="lazy"><span>Intelligence &amp; Creativity</span></li>
+                            <li><img src="/static/spironova_ai_images/spironova_ai_leaf.png" alt="" width="48" height="48" loading="lazy"><span>Wisdom &amp; Inspiration</span></li>
+                            <li><img src="/static/spironova_ai_images/spironova_ai_bulb.png" alt="" width="48" height="48" loading="lazy"><span>Ideas That Illuminate</span></li>
+                    </ul>
+                    <blockquote class="company-quote reveal">"We believe that AI should amplify human creativity — not replace it. Innovation should always have a heartbeat — driven by purpose and humanity."</blockquote>
+                </div>
+                <div class="company-values" aria-labelledby="companyValuesTitle">
+                    <div class="reveal"><h3 id="companyValuesTitle">Our Core Values</h3><p>Guided by wisdom, powered by AI, and inspired by humanity.</p></div>
+                    <ul class="approach-list">
+                        <li class="reveal stagger-0"><span class="approach-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span><div><h4>Innovation with Integrity</h4><p>We create with honesty, empathy, and purpose, ensuring our technology serves humanity ethically and responsibly.</p></div></li>
+                        <li class="reveal stagger-1"><span class="approach-icon"><i class="fa-solid fa-user-friends" aria-hidden="true"></i></span><div><h4>Human-Centered AI</h4><p>Technology should feel personal, not mechanical. We build AI that understands, empowers, and elevates human potential.</p></div></li>
+                        <li class="reveal stagger-0"><span class="approach-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><div><h4>Continuous Learning</h4><p>Growth never ends, and neither do we. We're committed to evolving with our users and the ever-changing technology landscape.</p></div></li>
+                        <li class="reveal stagger-1"><span class="approach-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></span><div><h4>Collaboration & Creativity</h4><p>Great things happen when bright minds come together. We foster environments where innovation thrives through shared knowledge.</p></div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== FAQ ============================== -->
+        <section class="section faq-section" aria-labelledby="faqTitle">
+            <div class="container">
+                <div class="section-label reveal"><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>Support</span></div>
+                <div class="faq-layout">
+                    <div class="reveal from-left">
+                        <h2 id="faqTitle">Frequently asked questions</h2>
+                        <p>Have a question that is not covered here? <br><a href="/contact">Contact our team.</a></p>
+                    </div>
+                    <div class="faq-list">
+                        <details class="reveal stagger-0"><summary>Which Spironova product is right for my organization? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>Spironova Health serves hospitals and clinics; SpiroSchool and SpiroCampus serve schools and colleges; SpiroHire AI supports recruitment teams. SpiroConnect AI manages incoming appointment calls, and AI Patient Follow-up handles outgoing patient reminders. Our team can recommend the right fit after reviewing your workflow.</p></details>
+                        <details class="reveal stagger-1"><summary>Can we schedule a product demonstration? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>Yes. Select “Request a demo” on any product, or contact our team directly. We will review your requirements, walk you through current capabilities and arrange a suitable demonstration.</p></details>
+                        <details class="reveal stagger-2"><summary>Do you develop custom websites and software? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>Yes. We build websites for businesses and individuals, including corporate sites, online stores, portfolios and booking platforms, and we also take on custom software and AI projects. Website packages and inclusions are detailed in our brochure library.</p></details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== CONTACT ============================== -->
+        <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+            <div class="container">
+                <div class="section-label reveal"><span class="section-badge"><span class="section-badge-icon"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>Get in touch</span></div>
+                <div class="contact-banner reveal zoom">
+                    <div class="contact-art" aria-hidden="true"></div>
+                    <div class="contact-copy"><h2 id="contactTitle">Let’s discuss <br>your requirements.</h2><p>Tell us about your organization, your workflows and your goals. Our team will get back to you with the next steps.</p></div>
+                    <div class="contact-banner-actions"><a href="/contact" class="button button-white button-lg">Contact our team</a><a href="tel:+919363724678"><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 93637 24678</a></div>
+                </div>
+            </div>
+        </section>
     </main>
-  </body>
+
+    <!-- ============================== FOOTER ============================== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="/"><img src="/static/spironova_ai_images/spironova_tech_images.png" alt="" width="40" height="40"><span>Spironova <b>AI</b></span></a>
+                <p>Business software, applied AI and website development for healthcare, education, recruitment and growing businesses.</p>
+                <a href="tel:+919363724678"><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 93637 24678</a>
+            </div>
+            <div><h2>Products</h2><a href="/products" data-open-product="health" aria-haspopup="dialog">Spironova Health</a><a href="/products" data-open-product="connect" aria-haspopup="dialog">SpiroConnect AI</a><a href="/products" data-open-product="followup" aria-haspopup="dialog">AI Patient Follow-up</a><a href="/products" data-open-product="school" aria-haspopup="dialog">SpiroSchool</a><a href="/products" data-open-product="campus" aria-haspopup="dialog">SpiroCampus</a><a href="/products" data-open-product="hire" aria-haspopup="dialog">SpiroHire AI</a></div>
+            <div><h2>Company</h2><a href="/services">Industry solutions</a><a href="/websites">Website development</a><a href="/mentor">Spironova Mentor</a><a href="/resources">Resources</a><a href="/about">About us</a><a href="/contact">Contact us</a></div>
+            <div><h2>Support</h2><a href="/contact">Contact our team</a><a href="/privacy">Privacy policy</a><a href="/terms">Terms of service</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© <span data-current-year>2026</span> Spironova AI. All rights reserved.</span><span>Innovate · Automate · Accelerate</span></div>
+    </footer>
+
+    <!-- ============================== DIALOGS ============================== -->
+    <dialog id="productDialog" class="product-dialog" aria-labelledby="productDialogTitle">
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Close product details" autofocus><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <h2 id="productDialogTitle" class="sr-only">Our products</h2>
+        <div class="product-detail teal" data-product-detail="health" hidden>
+            <div class="detail-art"><img src="/static/images/home/health-detail.jpg" alt="Spironova Health brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Healthcare</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For hospitals, clinics, and specialist care centres</span>
+                <h3>Spironova Health</h3>
+                <p class="detail-headline">Connected care. Simpler operations.</p>
+                <p>Follow the patient journey from registration and consultation to admission, treatment, billing, and discharge. Give doctors, reception, nursing, pharmacy, and administration a clearer view of their work.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Patient records &amp; consultations</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Appointments &amp; queue management</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Admissions, wards &amp; beds</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Pharmacy, stock &amp; billing</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Reports &amp; organization branding</li></ul><div class="detail-workflow"><span>Register</span><span>Coordinate care</span><span>Review &amp; follow up</span></div><div class="detail-actions"><a href="/contact?interest=spironova-health" class="button button-primary">Request a demo</a><a href="/brochures/health.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+        <div class="product-detail teal" data-product-detail="connect" hidden>
+            <div class="detail-art"><img src="/static/images/home/connect-detail.jpg" alt="SpiroConnect AI brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i> Healthcare</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For hospital and clinic reception teams</span>
+                <h3>SpiroConnect AI</h3>
+                <p class="detail-headline">A simpler way to book care.</p>
+                <p>Patients call the hospital or clinic, explain what they need, and receive appointment support by voice. The assistant checks the relevant details and updates the appointment workflow, reducing routine reception calls.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Incoming patient appointment calls</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Book, cancel &amp; reschedule</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Doctor &amp; appointment availability</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Spoken confirmations</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Appointment-system updates</li></ul><div class="detail-workflow"><span>Patient calls</span><span>AI checks details</span><span>Appointment updated</span></div><div class="detail-actions"><a href="/contact?interest=spiroconnect-ai" class="button button-primary">Request a demo</a><a href="/brochures/connect.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+        <div class="product-detail teal" data-product-detail="followup" hidden>
+            <div class="detail-art"><img src="/static/images/home/followup-detail.jpg" alt="AI Patient Follow-up brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Healthcare</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For hospital and clinic care-coordination teams</span>
+                <h3>AI Patient Follow-up</h3>
+                <p class="detail-headline">Keep the next step in care connected.</p>
+                <p>Support the work that happens after a consultation or discharge. Remind selected patients about the next steps provided by their care team, and help staff see who was contacted and what follow-up remains.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Patients due for follow-up</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Outgoing AI reminder calls</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Appointments, tests &amp; medicine reminders</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Care-team instruction reminders</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Call outcomes &amp; response tracking</li></ul><div class="detail-workflow"><span>Identify patients</span><span>Call &amp; remind</span><span>Record follow-up</span></div><div class="detail-actions"><a href="/contact?interest=patient-followup" class="button button-primary">Request a demo</a><a href="/brochures/followup.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+        <div class="product-detail blue" data-product-detail="school" hidden>
+            <div class="detail-art"><img src="/static/images/home/school-detail.jpg" alt="SpiroSchool brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-school" aria-hidden="true"></i> Education</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For school leaders, teachers, and administrators</span>
+                <h3>SpiroSchool</h3>
+                <p class="detail-headline">One school. A clearer picture.</p>
+                <p>Replace scattered registers and spreadsheets with a connected view of school life. Help teachers see their classes clearly and give school leaders the information they need to support students.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Student profiles &amp; class records</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Attendance &amp; early support insights</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Exams, marks &amp; academic trends</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Fees, behaviour &amp; leave approvals</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Staff &amp; student portals</li></ul><div class="detail-workflow"><span>Organize records</span><span>Track activity</span><span>Understand progress</span></div><div class="detail-actions"><a href="/contact?interest=spiroschool" class="button button-primary">Request a demo</a><a href="/brochures/school.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+        <div class="product-detail blue" data-product-detail="campus" hidden>
+            <div class="detail-art"><img src="/static/images/home/campus-detail.jpg" alt="SpiroCampus brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For college management, departments, and faculty</span>
+                <h3>SpiroCampus</h3>
+                <p class="detail-headline">Your campus, working together.</p>
+                <p>Help management see the college-wide picture while departments, faculty, and students access the information relevant to them. Connect day-to-day administration with attendance and academic performance insights.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Departments, courses &amp; semesters</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Student &amp; faculty records</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Attendance monitoring</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Exams, results &amp; fee visibility</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Academic analytics &amp; role-based access</li></ul><div class="detail-workflow"><span>Connect departments</span><span>Manage academics</span><span>Understand outcomes</span></div><div class="detail-actions"><a href="/contact?interest=spirocampus" class="button button-primary">Request a demo</a><a href="/brochures/campus.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+        <div class="product-detail violet" data-product-detail="hire" hidden>
+            <div class="detail-art"><img src="/static/images/home/hire-detail.jpg" alt="SpiroHire AI brochure cover" width="1055" height="1491" loading="lazy" decoding="async"><span class="detail-art-label"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Hiring</span></div>
+            <div class="detail-copy">
+                <span class="eyebrow">For recruitment teams and hiring managers</span>
+                <h3>SpiroHire AI</h3>
+                <p class="detail-headline">Better conversations. Clearer hiring.</p>
+                <p>Bring application review, screening, technical discussions, coding assessment, and final review into an organized hiring journey. AI supports the process; recruiters and managers remain in control of hiring decisions.</p>
+                <ul class="benefit-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Resume screening &amp; job matching</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Conversational AI voice interviews</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Role-specific interview stages</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Scores, summaries &amp; transcripts</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Human review &amp; offer workflow</li></ul><div class="detail-workflow"><span>Match candidates</span><span>Interview &amp; evaluate</span><span>Human review</span></div><div class="detail-actions"><a href="/contact?interest=spirohire-ai" class="button button-primary">Request a demo</a><a href="/brochures/hire.pdf" target="_blank" rel="noopener" class="text-link">View brochure (PDF)</a></div>
+            </div>
+        </div>
+    </dialog>
+
+</body>
 </html>
