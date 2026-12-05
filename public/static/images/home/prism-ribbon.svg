@@ -2,10 +2,10 @@
   <title>Open diagonal gradient ribbon</title>
   <defs>
     <linearGradient id="ribbon" x1="1120" y1="0" x2="120" y2="1000" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#E9A0AE" stop-opacity="0"/>
-      <stop offset=".09" stop-color="#E9A0AE" stop-opacity=".85"/>
-      <stop offset=".24" stop-color="#A28BDE"/>
-      <stop offset=".53" stop-color="#8B9BE6"/>
+      <stop offset="0" stop-color="#658BCF" stop-opacity="0"/>
+      <stop offset=".09" stop-color="#658BCF" stop-opacity=".85"/>
+      <stop offset=".24" stop-color="#769ADD"/>
+      <stop offset=".53" stop-color="#8AACE6"/>
       <stop offset=".78" stop-color="#82B5EB"/>
       <stop offset="1" stop-color="#A8D5EE" stop-opacity="0"/>
     </linearGradient>

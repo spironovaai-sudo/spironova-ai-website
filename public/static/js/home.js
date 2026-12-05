@@ -79,71 +79,104 @@
     }
 
     const preview = document.getElementById('heroShowcase');
-    const previewTabs = [...document.querySelectorAll('[data-preview]')];
+    const previewContent = preview.querySelector('.preview-content');
+    const previewTabs = [...preview.querySelectorAll('[data-preview]')];
+    const previews = previewTabs.map(tab => {
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        return {
+            tab,
+            panel,
+            steps: [...panel.querySelectorAll('[data-preview-step]')],
+            frames: [...panel.querySelectorAll('[data-preview-frame]')],
+        };
+    });
     const pauseButton = document.getElementById('previewPause');
     const pauseIcon = pauseButton.querySelector('i');
     const pauseLabel = pauseButton.querySelector('span');
     const flowLines = document.getElementById('heroFlowLines');
     let currentPreview = 0;
+    let currentStep = 0;
     let paused = false;
     let hovering = false;
-    let previewVisible = true;
-    let timer = null;
-    const activatePreview = tab => {
-        currentPreview = previewTabs.indexOf(tab);
-        previewTabs.forEach(item => {
-            const active = item === tab;
-            item.setAttribute('aria-selected', String(active));
-            item.tabIndex = active ? 0 : -1;
-            const panel = document.getElementById(item.getAttribute('aria-controls'));
+    let previewVisible = !('IntersectionObserver' in window);
+
+    function showPreview(previewIndex, stepIndex = 0) {
+        currentPreview = previewIndex;
+        currentStep = stepIndex;
+        const { steps, frames } = previews[previewIndex];
+        steps.forEach((step, index) => step.setAttribute('aria-pressed', String(index === stepIndex)));
+        frames.forEach((frame, index) => { frame.hidden = index !== stepIndex; });
+        previews.forEach(({ tab, panel }, index) => {
+            const active = index === previewIndex;
+            tab.setAttribute('aria-selected', String(active));
+            tab.tabIndex = active ? 0 : -1;
             panel.hidden = !active;
-            panel.classList.toggle('is-active', active);
         });
-    };
-    function syncPreviewTimer() {
-        clearInterval(timer);
-        // Never change tabs behind an open product pop-up: closing it returns focus to the
-        // product line that opened it, which must still be on screen.
+    }
+
+    function syncPreviewPlayback() {
+        // The active product link must still be visible when the dialog restores focus.
         const dialogOpen = Boolean(document.querySelector('dialog[open]'));
         const motionOff = paused || reducedMotion.matches;
         const suspended = motionOff || document.hidden || dialogOpen;
-        const running = !suspended && !hovering && previewVisible && !preview.contains(document.activeElement);
-        if (running) timer = setInterval(() => activatePreview(previewTabs[(currentPreview + 1) % previewTabs.length]), 6500);
+        const running = !suspended && !hovering && previewVisible && !previewContent.contains(document.activeElement);
+        preview.classList.toggle('preview-playing', running);
         document.body.classList.toggle('home-motion-paused', suspended);
-        preview.classList.toggle('preview-paused', suspended || !previewVisible);
         if (flowLines) flowLines.classList.toggle('is-paused', suspended || !previewVisible);
         pauseButton.setAttribute('aria-pressed', String(motionOff));
         pauseButton.disabled = reducedMotion.matches;
-        pauseButton.setAttribute('aria-label', reducedMotion.matches ? 'Animation disabled by your reduced-motion preference' : paused ? 'Resume looping animations and automatic product previews' : 'Pause looping animations and automatic product previews');
-        // Keep the button's children in place: replacing them during focusin
-        // can cancel a pointer click between mousedown and mouseup.
+        pauseButton.setAttribute('aria-label', reducedMotion.matches ? 'Animation disabled by your reduced-motion preference' : paused ? 'Resume looping animations and product walkthroughs' : 'Pause looping animations and product walkthroughs');
         pauseIcon.classList.toggle('fa-play', motionOff);
         pauseIcon.classList.toggle('fa-pause', !motionOff);
         pauseLabel.textContent = reducedMotion.matches ? 'Motion off' : paused ? 'Play' : 'Pause';
     }
-    previewTabs.forEach(tab => tab.addEventListener('click', () => {
-        activatePreview(tab);
-        syncPreviewTimer();
-    }));
-    tabKeyboard(previewTabs, tab => { activatePreview(tab); syncPreviewTimer(); });
-    pauseButton.addEventListener('click', () => { paused = !paused; syncPreviewTimer(); });
-    preview.addEventListener('mouseenter', () => { hovering = true; syncPreviewTimer(); });
-    preview.addEventListener('mouseleave', () => { hovering = false; syncPreviewTimer(); });
-    preview.addEventListener('focusin', syncPreviewTimer);
-    preview.addEventListener('focusout', () => setTimeout(syncPreviewTimer, 0));
-    document.addEventListener('visibilitychange', syncPreviewTimer);
-    reducedMotion.addEventListener('change', syncPreviewTimer);
-    // Native product and video dialogs both suspend decorative motion.
+
+    function selectPreview(tab) {
+        const index = previewTabs.indexOf(tab);
+        if (index !== currentPreview) showPreview(index);
+    }
+    previews.forEach(({ tab, panel, steps }, previewIndex) => {
+        tab.addEventListener('click', () => selectPreview(tab));
+        steps.forEach((step, stepIndex) => step.addEventListener('click', () => showPreview(previewIndex, stepIndex)));
+        panel.querySelector('.preview-chapters').hidden = false;
+    });
+    tabKeyboard(previewTabs, selectPreview);
+
+    // The visible progress bar is the playback clock, so pausing keeps its exact position.
+    preview.addEventListener('animationend', event => {
+        const { steps } = previews[currentPreview];
+        if (event.animationName !== 'previewChapterProgress' || event.target.closest('[data-preview-step]') !== steps[currentStep]) return;
+        const nextStep = currentStep + 1;
+        if (nextStep < steps.length) showPreview(currentPreview, nextStep);
+        else showPreview((currentPreview + 1) % previews.length);
+    });
+    pauseButton.addEventListener('click', () => { paused = !paused; syncPreviewPlayback(); });
+    previewContent.addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'mouse') return;
+        hovering = true;
+        syncPreviewPlayback();
+    });
+    previewContent.addEventListener('pointerleave', event => {
+        if (event.pointerType !== 'mouse') return;
+        hovering = false;
+        syncPreviewPlayback();
+    });
+    previewContent.addEventListener('focusin', syncPreviewPlayback);
+    previewContent.addEventListener('focusout', () => setTimeout(syncPreviewPlayback, 0));
+    document.addEventListener('visibilitychange', syncPreviewPlayback);
+    reducedMotion.addEventListener('change', syncPreviewPlayback);
     if ('MutationObserver' in window) {
-        const dialogObserver = new MutationObserver(syncPreviewTimer);
+        const dialogObserver = new MutationObserver(syncPreviewPlayback);
         document.querySelectorAll('dialog').forEach(dialog => dialogObserver.observe(dialog, { attributes: true, attributeFilter: ['open'] }));
     }
     if ('IntersectionObserver' in window) new IntersectionObserver(entries => {
-        previewVisible = entries[0].isIntersecting;
-        syncPreviewTimer();
-    }).observe(preview);
+        previewVisible = entries[0].intersectionRatio >= .35;
+        syncPreviewPlayback();
+    }, { threshold: .35 }).observe(preview);
+    preview.querySelector('.hero-tabs').hidden = false;
+    pauseButton.hidden = false;
     document.body.classList.add('home-motion-ready');
-    syncPreviewTimer();
+    syncPreviewPlayback();
 
     // Product filters and accessible native detail dialogs.
     const productCards = [...document.querySelectorAll('[data-product-category]')];
@@ -165,6 +198,7 @@
     const productDialog = document.getElementById('productDialog');
     let productOpener;
     document.querySelectorAll('[data-open-product]').forEach(trigger => trigger.addEventListener('click', event => {
+        if (trigger.matches('a') && (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
         const detail = [...document.querySelectorAll('[data-product-detail]')].find(panel => panel.dataset.productDetail === trigger.dataset.openProduct);
         if (!detail || !productDialog.showModal) return;
         event.preventDefault();
@@ -176,7 +210,7 @@
         document.documentElement.classList.add('modal-open');
         document.body.classList.add('modal-open');
         productDialog.scrollTop = 0;
-        syncPreviewTimer();
+        syncPreviewPlayback();
     }));
     productDialog.querySelector('[data-close-dialog]').addEventListener('click', () => productDialog.close());
     productDialog.addEventListener('click', event => {
@@ -187,7 +221,7 @@
     productDialog.addEventListener('close', () => {
         document.body.classList.remove('modal-open');
         document.documentElement.classList.remove('modal-open');
-        syncPreviewTimer();
+        syncPreviewPlayback();
         if (productOpener && productOpener.isConnected) {
             const menu = productOpener.closest('details');
             if (menu && !menu.open && window.innerWidth < 1024) menuButton.focus({ preventScroll: true });
@@ -269,8 +303,15 @@
         else window.scrollTo({ top: 0, behavior });
     }
 
-    const initialPath = window.location.pathname.replace(/\/$/, '') || '/';
-    let initialPositionPending = sectionByPath.has(initialPath);
+    function locationSection() {
+        const anchor = document.getElementById(window.location.hash.slice(1));
+        if (anchor) return anchor.id;
+        return sectionByPath.get(window.location.pathname.replace(/\/$/, '') || '/');
+    }
+
+    const initialUrl = window.location.href;
+    const initialSection = locationSection();
+    let initialPositionPending = Boolean(initialSection);
     document.addEventListener('click', event => {
         if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         const link = event.target.closest('a[href]');
@@ -294,15 +335,13 @@
     });
     window.addEventListener('popstate', () => {
         initialPositionPending = false;
-        if (window.location.pathname === '/' || sectionByPath.has(window.location.pathname)) {
-            scrollHomeSection(sectionByPath.get(window.location.pathname), 'instant');
-        }
+        scrollHomeSection(locationSection(), 'instant', !window.location.hash);
     });
 
     // Direct visits land at the section, including after images and web fonts settle.
     function positionInitialSection() {
-        if (initialPositionPending && (window.location.pathname.replace(/\/$/, '') || '/') === initialPath) {
-            scrollHomeSection(sectionByPath.get(initialPath), 'instant', false);
+        if (initialPositionPending && window.location.href === initialUrl) {
+            scrollHomeSection(initialSection, 'instant', false);
         }
     }
     if (initialPositionPending) {
